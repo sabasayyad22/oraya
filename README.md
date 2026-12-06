@@ -1,3 +1,5 @@
+https://oraya-silk.vercel.app
+
 # ORAYA — Fine Jewellery
 
 ORAYA is a React 19 + TypeScript + Vite storefront. It retains the original scroll-driven 481-frame cinematic film, 12-piece Atelier catalogue, tactile interactive Archives book, supplied product photographs, product pages, persistent shopping bag, and editorial styling.
